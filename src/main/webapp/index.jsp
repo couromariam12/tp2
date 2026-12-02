@@ -8,5 +8,10 @@
 <h1><%= "Hello World!" %></h1>
 <br/>
 <a href="hello-servlet">Hello Servlet</a>
+<br/>
+<a href="accueil">Accueil Servlet</a>
+<br/>
+<a href="info">Informations du serveur</a>
+
 </body>
 </html>
